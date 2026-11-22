@@ -4,7 +4,7 @@
  * off the key described below:
 
 
- * *  Category  : petal colour   (Memory=green, Travel=blue,
+ * *  Category  : petal colour   (Memory=green, Weather=blue,
  *                               Study/Work=red, Social=yellow,
  *                               Technology=purple)
  *  Intensity : flower size (1 = tiny, 5 = huge)
@@ -15,18 +15,23 @@
  *  Randomness is ONLY used for where in each 'garden bed' a flower is planted.
  */
 
- import java.util.*;
- String[] categories = {"Memory", "Weather", "Study/Work", "Social", "Technology"};
- color [] catColours;
- Table table;
- int intenstiy;
- boolean isNull = true;
+import java.util.*;
+String[] categories = {"Memory", "Weather", "Study/Work", "Social", "Technology"};
+color [] catColours;
+Table table;
 
- ArrayList<Flower> garden = new ArrayList<Flower>();  // All data points
+ArrayList<Flower> garden = new ArrayList<Flower>();  // All data points
 
 void setup() {
     size(1260, 880);
     background(205,186, 136);
+    catColours = new color[] {
+        color( 96, 168,  98),   // Memory: green
+        color( 72, 124, 205),   // Travel: blue
+        color(214,  72,  76),   // Study/Work: red
+        color(243, 202,  64),   // Social: yellow
+        color(144,  94, 192)    // Technology: purple
+    };
     table = loadTable("frustrations.csv", "header");
     println(table.getRowCount());
     for (TableRow row : table.rows()) {
