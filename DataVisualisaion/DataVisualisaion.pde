@@ -18,12 +18,24 @@
  import java.util.*;
  String[] categories = {"Memory", "Travel", "Study/Work", "Social", "Technology"};
  color [] catColours;
+ Table table;
+ int intenstiy;
+ boolean isNull = true;
 
  ArrayList<Flower> garden = new ArrayList<Flower>();  // All data points
 
 void setup() {
     size(1260, 880);
     background(205,186, 136);
+    table = loadTable("frustrations.csv", "header");
+    println(table.getRowCount());
+    for (TableRow row : table.rows()) {
+        String location = row.getString("Location");
+        String category = row.getString("Category");
+        int intensity = row.getInt("Intensity");
+        println(category, location, intensity);
+    }
+
 
 }
 
