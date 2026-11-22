@@ -16,7 +16,7 @@
  */
 
  import java.util.*;
- String[] categories = {"Memory", "Travel", "Study/Work", "Social", "Technology"};
+ String[] categories = {"Memory", "Weather", "Study/Work", "Social", "Technology"};
  color [] catColours;
  Table table;
  int intenstiy;

@@ -1,6 +1,6 @@
 ID,Location,Category,Intensity
 1,Home,Technology,1
-2,Commute,Travel,3
+2,Commute,Social,3
 3,Uni,Technology,1
 4,Commute,Weather,2
 5,Uni,Social,1
@@ -10,13 +10,13 @@ ID,Location,Category,Intensity
 9,Work,Work,2
 10,Work,Social,1
 11,Uni,Social,4
-12,Commute,Travel,2
+12,Commute,Technology,2
 13,Commute,Weather,1
-14,Commute,Travel,5
+14,Commute,Social,5
 15,Uni,Study,2
 16,Home,Study,3
 17,Home,Technology,5
-18,Commute,Travel,1
+18,Commute,Weather,1
 19,Other,Social,2
 20,Commute,Technology,4
 21,Other,Memory,2
@@ -33,7 +33,7 @@ ID,Location,Category,Intensity
 32,Other,Social,3
 33,Uni,Study,1
 34,Work,Work,3
-35,Home,Travel,1
+35,Home,Technology,1
 36,Uni,Study,2
 37,Home,Social,4
 38,Home,Technology,2
@@ -42,7 +42,7 @@ ID,Location,Category,Intensity
 41,Home,Study,3
 42,Uni,Work,1
 43,Commute,Social,5
-44,Work,Travel,2
+44,Work,Social,2
 45,Work,Social,5
 46,Commute,Technology,2
 47,Other,Memory,2
