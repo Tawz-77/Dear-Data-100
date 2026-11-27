@@ -15,7 +15,6 @@
  *  Randomness is ONLY used for where in each 'garden bed' a flower is planted.
  */
 
-import java.util.*;
 String[] categories = {"Memory", "Weather", "Study/Work", "Social", "Technology"};
 color [] catColours;
 Table table;
