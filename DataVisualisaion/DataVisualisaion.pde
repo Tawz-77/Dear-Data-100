@@ -55,7 +55,7 @@ void keyPressed() {
   if (key == ' ') breeze = !breeze;
 }
 
-// ---------- data -> flowers ----------
+
 
 void plantGarden() {
   randomSeed(7);   // same layout every run
@@ -84,7 +84,7 @@ color colourFor(String category) {
   for (int i = 0; i < categories.length; i++) {
     if (categories[i].equals(category)) return catColours[i];
   }
-  return color(150);   // grey fallback for anything unexpected
+  return color(150);   
 }
 
 float[] zoneFor(String location) {
@@ -97,7 +97,7 @@ float[] zoneFor(String location) {
   }
 }
 
-// ---------- background layer ----------
+// Building backround for canvas
 
 void buildBeds() {
   beds = createGraphics(width, height);
