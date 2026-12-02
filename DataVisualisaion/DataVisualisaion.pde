@@ -4,7 +4,7 @@
  * off the key described below:
 
 
- * *  Category  : petal colour   (Memory=green, Weather=blue,
+ *  Category  : petal colour   (Memory=green, Weather=blue,
  *                               Study/Work=red, Social=yellow,
  *                               Technology=purple)
  *  Intensity : flower size (1 = tiny, 5 = huge)
